@@ -1,0 +1,21 @@
+{
+  "skills": {
+    "sleek-design-mobile-apps": {
+      "commit": "fd46bd2eaf28707c339eda1f6b832a12b2b63e5a",
+      "computedHash": "2af677afd3763c6291f1cca82f0d2641be0e190763fba710e1769d7186f16614",
+      "installMode": "copy",
+      "skillPath": "skills/design-mobile-apps/SKILL.md",
+      "source": "sleekdotdesign/agent-skills",
+      "sourceType": "github"
+    },
+    "stageshow": {
+      "commit": "299140fafd08df55a9c234e610c3f64af3f45531",
+      "computedHash": "faaf72b41c206b98da5788093eb07fcdceb80dee90b5dc6dd921048196279474",
+      "installMode": "copy",
+      "skillPath": "stageshow/SKILL.md",
+      "source": "benjitaylor/skills",
+      "sourceType": "github"
+    }
+  },
+  "version": 2
+}
